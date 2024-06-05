@@ -48,7 +48,7 @@ Fluxo Secundário:
 
 ***
 
-C - 03 | Visualizar Carrinho
+UC - 03 | Visualizar Carrinho
 Ator Principal: Usuário
 
 Pré-condições: Usuário precisa estar online no sistema com um identificador único.
