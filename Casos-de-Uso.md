@@ -79,12 +79,14 @@ Fluxo Principal:
 
 1. O Usuário entra no sistema com um identificador único.
 2. O sistema exibe as ações que o usuário pode realizar.
-3. O usuário seleciona a opção Visualizar Extrato.
-4. O sistema exibe o Extrato de compras que o usuário realizou.
+3. O usuário seleciona a opção admin
+4. O sistema exibe as ações de administração
+5. O usuário seleciona a opção Visualizar Extrato.
+6. O sistema exibe o Extrato da compras históricas do software.
 
 Fluxo Secundário:
-4.1 Se o usuário não tiver efetuado nenhuma compra, o sistema então informará que o extrato está vazio.
-4.2 Retorna ao passo 2
+5.1 Se nenhum usuário tiver efetuado alguma compra, o sistema então informará que o extrato está vazio.
+5.2 Retorna ao passo 2
 
 ***
 
