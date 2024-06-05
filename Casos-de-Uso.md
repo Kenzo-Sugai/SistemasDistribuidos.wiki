@@ -2,6 +2,7 @@
 ![image](https://github.com/Kenzo-Sugai/SistemasDistribuidos/assets/79611160/584bfac0-bb27-4c12-b170-5db7ceadae27)
 
 UC - 01 | Visualizar Produtos
+
 Ator Principal: Usuário
 
 Pré-condições: Usuário precisa estar online no sistema com um identificador único.
@@ -19,6 +20,7 @@ Fluxo Principal:
 ***
 
 UC - 02 | Adicionar Produto ao Carrinho
+
 Ator Principal: Usuário
 
 Pré-Condições:
@@ -49,6 +51,7 @@ Fluxo Secundário:
 ***
 
 UC - 03 | Visualizar Carrinho
+
 Ator Principal: Usuário
 
 Pré-condições: Usuário precisa estar online no sistema com um identificador único.
@@ -69,6 +72,7 @@ Fluxo Secundário:
 ***
 
 UC - 04 | Visualizar Extrato
+
 Ator Principal: Usuário
 
 Pré-condições: Usuário precisa estar online no sistema com um identificador único.
@@ -91,6 +95,7 @@ Fluxo Secundário:
 ***
 
 UC - 05 | Finalizar Compra
+
 Ator Principal: Usuário
 
 Pré-condições: Usuário precisa adicionar um produto ao carrinho
