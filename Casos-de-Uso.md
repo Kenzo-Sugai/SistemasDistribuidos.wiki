@@ -16,6 +16,8 @@ Fluxo Principal:
 4. O sistema exibe os produtos esgotados e disponíveis da loja.
 5. O sistema verifica as credenciais do usuário.
 
+***
+
 UC - 02 | Adicionar Produto ao Carrinho
 Ator Principal: Usuário
 
@@ -43,3 +45,52 @@ Fluxo Secundário:
 6.1 O usuário digita uma quantidade maior que a disponível no estoque do produto escolhido.
 6.2 O sistema retorna mensagem de erro informando que a quantidade não está disponível
 6.3 Retorna para o passo 2.
+
+***
+
+C - 03 | Visualizar Carrinho
+Ator Principal: Usuário
+
+Pré-condições: Usuário precisa estar online no sistema com um identificador único.
+
+Pós-condições: Não possui.
+
+Fluxo Principal:
+
+1. O Usuário entra no sistema com um identificador único.
+2. O sistema exibe as ações que o usuário pode realizar.
+3. O usuário seleciona a opção Visualizar Carrinho.
+4. O sistema exibe os produtos que o usuário adicionou ao carrinho. 
+
+Fluxo Secundário:
+4.1 Se o usuário não tiver adicionado nada ao carrinho, o sistema informará que não existem produtos no carrinho 
+4.2 Retorna ao passo 2
+
+***
+
+UC - 04 | Visualizar Extrato
+Ator Principal: Usuário
+
+Pré-condições: Usuário precisa estar online no sistema com um identificador único.
+
+Pós-condições: Não possui.
+
+Fluxo Principal:
+
+1. O Usuário entra no sistema com um identificador único.
+2. O sistema exibe as ações que o usuário pode realizar.
+3. O usuário seleciona a opção Visualizar Extrato.
+4. O sistema exibe o Extrato de compras que o usuário realizou.
+
+Fluxo Secundário:
+4.1 Se o usuário não tiver efetuado nenhuma compra, o sistema então informará que o extrato está vazio.
+4.2 Retorna ao passo 2
+
+***
+
+UC - 05 | Finalizar Compra
+Ator Principal: Usuário
+
+Pré-condições: Usuário precisa adicionar um produto ao carrinho
+
+Pós-condições:
