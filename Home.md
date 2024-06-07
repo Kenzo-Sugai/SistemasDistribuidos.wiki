@@ -2,7 +2,7 @@
 
 ## Descrição
 
-Um e-commerce, tipo Amazon e MangazineLuiza com comunicação cliente e servidor. Totalmente estruturado na arquitetura em camadas boundary, control 
+Um e-commerce, tipo Amazon e Mangazine Luiza com comunicação cliente e servidor. Totalmente estruturado na arquitetura em camadas boundary, control 
 e entity.
 
 ## Como executar?
