@@ -1,4 +1,4 @@
-# Projeto de Sistemas Distribuidos - Client/Server e-comerce
+# Projeto de Sistemas Distribuidos - Client/Server e-Commerce
 
 ## Descrição
 
