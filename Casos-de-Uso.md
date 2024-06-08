@@ -1,4 +1,4 @@
-# Diagrama + Especificações
+## Diagrama + Especificações
 <img src="https://github.com/Kenzo-Sugai/SistemasDistribuidos/assets/37374749/0ea2dd5a-35ff-44ec-9f86-8ca806e97ff9" width="700" height="600">
 
 
