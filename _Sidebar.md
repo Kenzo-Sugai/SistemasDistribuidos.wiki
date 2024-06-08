@@ -1,5 +1,5 @@
 **Projeto Sistemas Distribuídos 💻💻**
-* [Integrantes](https://github.com/Kenzo-Sugai/SistemasDistribuidos/wiki/Integrantes)
 * [Home](https://github.com/Kenzo-Sugai/SistemasDistribuidos/wiki)
-* [Casos de Uso](https://github.com/Kenzo-Sugai/SistemasDistribuidos/wiki/Casos-de-Uso)
-* [Diagramas](https://github.com/Kenzo-Sugai/SistemasDistribuidos/wiki/Diagramas-de-Sequ%C3%AAncia)
+* [Integrantes](https://github.com/Kenzo-Sugai/SistemasDistribuidos/wiki/Integrantes)
+* [Diagramas de Casos de Uso](https://github.com/Kenzo-Sugai/SistemasDistribuidos/wiki/Casos-de-Uso)
+* [Diagramas de Sequência](https://github.com/Kenzo-Sugai/SistemasDistribuidos/wiki/Diagramas-de-Sequ%C3%AAncia)
