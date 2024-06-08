@@ -3,7 +3,7 @@
 <br><br><br>
 
 ## 2. Visualizar Carrinho
-<img src="https://github.com/Kenzo-Sugai/SistemasDistribuidos/assets/37374749/5106b5b9-f122-4425-b1b6-7d3572e01b71" length="400" height="300">
+<img src="https://github.com/Kenzo-Sugai/SistemasDistribuidos/assets/37374749/cc06dd7a-7d88-431e-b232-907d61764923" length="400" height="300">
 <br><br><br>
 
 ## 3. Visualizar Extrato de Compras
@@ -11,4 +11,4 @@
 <br><br><br>
 
 ## 4. Finalizar Compra
-<img src="https://github.com/Kenzo-Sugai/SistemasDistribuidos/assets/37374749/7a811606-ce08-4ea5-956d-32be3e4ff383" length="500" height="400">
+<img src="https://github.com/Kenzo-Sugai/SistemasDistribuidos/assets/37374749/0fd8707a-52a4-44d3-88ad-233c31c074d8" length="500" height="400">
