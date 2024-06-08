@@ -1,3 +1,4 @@
 
-![modelo de dominio](https://github.com/Kenzo-Sugai/SistemasDistribuidos/assets/37374749/c401dcd3-3f48-4ec9-8ded-801d0f13caab)
 [feito com Mermaid](https://mermaid.live/edit#pako:eNqFUsFqwzAM_RVjGLTQHHYNo5e1h11Gt11zEbaaGhw7k-2xrvR7xj5gX9Afm9q4TVoC0yGR9J6eIkU7qbxGWUplIYSFgZqgqZxgO2XEirxO0Ytdlzzak-79Z99gHy0wKDIKfJ9aEapBuAzRv6dByUsCF40GPcjVGI-6k6kIkYyrr5C-YBzPHRg0LvYIaKOMd0CDeiZMO8Z-OPIjEKturmZuoH3Iq5iLtnPCiHrmTPJ72lMIA8az9GS0r3eRvLVIw84pJCDjR3rdih3twzDdmq__0OVnJIhX4Nq4XOmbluDmE7vn3Z14RQuH78Mv5vEv26rkfSWFLwr2GnBbDs7HUwrFsx1-8mUNBu2KimKevYtayf-S0CkDlZMz2SA1YDQf6mk1lYwb5MuTJbsa15BsrGTl9kwF7vi2dUqWkRLOJPlUb2S5Bhs4Sq2GiPnQc3b_B41S8c0)
+
+![modelo de dominio](https://github.com/Kenzo-Sugai/SistemasDistribuidos/assets/37374749/12c517c0-3825-403d-90cd-0a75036679ad)
