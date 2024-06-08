@@ -17,7 +17,7 @@
 
 
 
-## UC_02
+## UC_02 | Adicionar Produto ao Carrinho
 | Campo          | Descrição                                                      |
 |----------------|----------------------------------------------------------------|
 | **UC - 02**    | **Adicionar Produto ao Carrinho**                              |
@@ -58,7 +58,7 @@
                                      
 
 
-## UC_04
+## UC_04 | Visualizar Extrato
 | Item             | Descrição                                                              |
 |-------------------|------------------------------------------------------------------------|
 | **UC - 04**       | **Visualizar Extrato**                                                 |
@@ -75,7 +75,7 @@
 |                   | 5.2 Retorna ao passo 2 do fluxo principal.                                               |
 
 
-## UC_05
+## UC_05 | Finalizar Compra
 | Campo             | Descrição                                                                                   |
 |-------------------|---------------------------------------------------------------------------------------------|
 | **UC - 05**       | **Finalizar Compra**                                                                        |
